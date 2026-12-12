@@ -1,0 +1,7 @@
+fastapi==0.141.1
+google-cloud-firestore==2.21.0
+httpx==0.28.1
+pydantic==2.13.4
+python-dotenv==1.2.2
+tzdata==2026.3
+uvicorn==0.52.1
